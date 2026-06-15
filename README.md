@@ -25,7 +25,7 @@ The script:
 ```bash
 .
 ├── data.csv
-└── predict_price.py
+└── main.py
 ```
 
 ## Dataset Format
